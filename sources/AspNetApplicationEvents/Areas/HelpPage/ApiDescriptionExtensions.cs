@@ -3,7 +3,7 @@ using System.Text;
 using System.Web;
 using System.Web.Http.Description;
 
-namespace AspNetApplicationEvents.Areas.HelpPage
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage
 {
     public static class ApiDescriptionExtensions
     {

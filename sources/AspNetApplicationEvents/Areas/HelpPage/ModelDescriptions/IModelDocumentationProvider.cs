@@ -1,7 +1,7 @@
 using System;
 using System.Reflection;
 
-namespace AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions
 {
     public interface IModelDocumentationProvider
     {

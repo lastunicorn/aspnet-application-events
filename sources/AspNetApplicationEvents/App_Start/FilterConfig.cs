@@ -1,7 +1,7 @@
 ﻿using System.Web;
 using System.Web.Mvc;
 
-namespace AspNetApplicationEvents
+namespace DustInTheWind.AspNetApplicationEvents
 {
     public class FilterConfig
     {

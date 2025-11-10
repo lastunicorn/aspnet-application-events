@@ -2,9 +2,9 @@ using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Net.Http.Headers;
 using System.Web.Http.Description;
-using AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions;
+using DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions;
 
-namespace AspNetApplicationEvents.Areas.HelpPage.Models
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.Models
 {
     /// <summary>
     /// The model that represents an API displayed on the help page.

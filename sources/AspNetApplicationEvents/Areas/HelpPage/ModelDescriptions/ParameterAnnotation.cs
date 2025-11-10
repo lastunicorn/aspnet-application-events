@@ -1,6 +1,6 @@
 using System;
 
-namespace AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions
 {
     public class ParameterAnnotation
     {

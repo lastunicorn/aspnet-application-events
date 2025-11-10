@@ -11,10 +11,10 @@ using System.Net.Http.Headers;
 using System.Web.Http;
 using System.Web.Http.Controllers;
 using System.Web.Http.Description;
-using AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions;
-using AspNetApplicationEvents.Areas.HelpPage.Models;
+using DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions;
+using DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.Models;
 
-namespace AspNetApplicationEvents.Areas.HelpPage
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage
 {
     public static class HelpPageConfigurationExtensions
     {

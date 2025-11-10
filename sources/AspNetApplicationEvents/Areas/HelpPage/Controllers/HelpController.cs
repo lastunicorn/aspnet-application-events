@@ -1,10 +1,10 @@
 using System;
 using System.Web.Http;
 using System.Web.Mvc;
-using AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions;
-using AspNetApplicationEvents.Areas.HelpPage.Models;
+using DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions;
+using DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.Models;
 
-namespace AspNetApplicationEvents.Areas.HelpPage.Controllers
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.Controllers
 {
     /// <summary>
     /// The controller that will handle requests for the help page.

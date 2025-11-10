@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 
-namespace AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage.ModelDescriptions
 {
     public class EnumTypeModelDescription : ModelDescription
     {

@@ -1,4 +1,4 @@
-namespace AspNetApplicationEvents.Areas.HelpPage
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage
 {
     /// <summary>
     /// Indicates whether the sample is used for request or response

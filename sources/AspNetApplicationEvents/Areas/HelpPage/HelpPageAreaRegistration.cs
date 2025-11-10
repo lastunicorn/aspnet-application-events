@@ -1,7 +1,7 @@
 using System.Web.Http;
 using System.Web.Mvc;
 
-namespace AspNetApplicationEvents.Areas.HelpPage
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage
 {
     public class HelpPageAreaRegistration : AreaRegistration
     {

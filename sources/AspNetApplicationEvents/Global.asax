@@ -1,1 +1,1 @@
-﻿<%@ Application Codebehind="Global.asax.cs" Inherits="AspNetApplicationEvents.WebApiApplication" Language="C#" %>
+﻿<%@ Application Codebehind="Global.asax.cs" Inherits="DustInTheWind.AspNetApplicationEvents.WebApiApplication" Language="C#" %>

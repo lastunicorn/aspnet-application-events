@@ -5,7 +5,7 @@ using System.Web;
 using System.Web.Mvc;
 using System.Web.Routing;
 
-namespace AspNetApplicationEvents
+namespace DustInTheWind.AspNetApplicationEvents
 {
     public class RouteConfig
     {

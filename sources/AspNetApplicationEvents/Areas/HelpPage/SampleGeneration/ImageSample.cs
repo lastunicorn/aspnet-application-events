@@ -1,6 +1,6 @@
 using System;
 
-namespace AspNetApplicationEvents.Areas.HelpPage
+namespace DustInTheWind.AspNetApplicationEvents.Areas.HelpPage
 {
     /// <summary>
     /// This represents an image sample on the help page. There's a display template named ImageSample associated with this class.
