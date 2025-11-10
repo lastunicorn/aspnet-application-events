@@ -1,6 +1,6 @@
 ﻿# ASP.NET Application Events
 
-A demo application that highlights the list of events raised by a ASP.NET application hosted by IIS.
+A demo application that highlights the list of events raised by a ASP.NET application (.NET Framework) hosted in IIS.
 
 ## License
 
